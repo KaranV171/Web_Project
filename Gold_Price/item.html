@@ -15,37 +15,39 @@
             <img src="Assets\images (1).jpg">
         </div>
         <div class="curr_caret">
-            <select class="currency">
-                <option>US</option>
-                <option>INR</option>
+            <select id="currency"  class="currency">
+                <option value="USD">USD</option>
+                <option value="INR">INR</option>
+                <option value="EUR">EUR</option>
             </select>
-            <select class="carat">
-                <option>24 Carat</option>
-                <option>22 Carat</option>
-                <option>18 Carat</option>
+            <select id="carat"  class="carat">
+                <option value="24">24 Carat</option>
+                <option value="22">22 Carat</option>
+                <option value="18">18 Carat</option>
             </select>
         </div>
         <div class="rate">
             <div class="box">
-                <h2>₹ 50,000</h2>
+                <h2 id="gram10">₹ 50,000</h2>
                 <p>10 Gram</p>
                 
             </div>
             <div class="box">
                 
-                <h2>₹ 1,00,000</h2>
+                <h2 id="gram20">₹ 1,00,000</h2>
                 <p>20 Gram</p>
             </div>
             <div class="box">
-                <h2>₹ 5,00,000</h2>
+                <h2 id="gram100">₹ 5,00,000</h2>
                 <p>100 Gram</p>
             </div>
             <div class="box">
-                <h2>₹ 25,00,000</h2>
+                <h2 id="gram500">₹ 25,00,000</h2>
                 <p>500 Gram</p>
             </div>
         </div>
         
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
